@@ -3,7 +3,8 @@
 ```
 Data from 538 Tread users who selected Technical Issues when exiting a Lanebreak workout early. 62 BugSnag errors found.
 Ordered from most to least users who experienced this error.
-Enter the Error ID on BugSnag for more information, like so: https://app.bugsnag.com/peloton-interactive/odyssey/errors/<ERROR ID>
+Enter the Error ID on BugSnag for more information, like so: 
+https://app.bugsnag.com/peloton-interactive/odyssey/errors/<ERROR ID>
 
 [01] BugSnag Error ID: 631f9900d3117a00088f0fd7. Early-Exit user/s affected: 393.
 	Severity: warning
