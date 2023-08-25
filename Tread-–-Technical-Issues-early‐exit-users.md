@@ -1,4 +1,5 @@
 ![Tread Users affected by BugSnag Errors (2)](https://github.com/gmolk/Docs/assets/133133200/71808294-d22c-425c-88a7-3a4017e624cb)
+_[W]: Warning. [E]: Error._
 
 ```
 Data from 538 Tread users who selected Technical Issues when exiting a Lanebreak workout early. 62 BugSnag errors found.
