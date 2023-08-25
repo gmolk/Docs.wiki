@@ -1,5 +1,14 @@
 ![Tread Users affected by BugSnag Errors (2)](https://github.com/gmolk/Docs/assets/133133200/71808294-d22c-425c-88a7-3a4017e624cb)
+
 _[W]: Warning. [E]: Error._
+
+
+### Source
+Data from **538 Tread users** who selected _Technical Issues_ when exiting a Lanebreak workout early. **62** BugSnag errors found.
+Ordered from most to least users who experienced this error.
+Enter the Error ID on BugSnag for more information, like so: 
+`https://app.bugsnag.com/peloton-interactive/odyssey/errors/<ERROR ID>`
+
 
 ```
 [01] BugSnag Error ID: 631f9900d3117a00088f0fd7. Early-Exit user/s affected: 393.
